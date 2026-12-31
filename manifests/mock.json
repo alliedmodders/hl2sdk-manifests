@@ -53,21 +53,7 @@
                 "lib/linux64/libtier0.so",
                 "lib/linux64/libvstdlib.so"
             ]
-        },
-        "uses_system_cxxlib": false
-    },
-    "mac": {
-        "x86_64": {
-            "postlink_libs": [
-                "lib/osx64/mathlib.a",
-                "lib/osx64/tier1.a"
-            ],
-            "dynamic_libs": [
-                "lib/osx64/libtier0.dylib",
-                "lib/osx64/libvstdlib.dylib"
-            ]
-        },
-        "cxxlib": "c++"
+        }
     },
     "windows": {
         "x86": {

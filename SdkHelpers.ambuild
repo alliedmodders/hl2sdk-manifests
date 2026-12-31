@@ -235,9 +235,7 @@ class SdkHelpers(object):
                 cxx.defines += ['COMPILER_MSVC32', 'WIN32']
             elif cxx.target.arch == 'x86_64':
                 cxx.defines += ['COMPILER_MSVC64', 'WIN32', 'WIN64']
-
-            if cxx.version >= 1900:
-                cxx.linkflags += ['legacy_stdio_definitions.lib']
+            cxx.linkflags += ['legacy_stdio_definitions.lib']
         else:
             cxx.defines += ['COMPILER_GCC', '_LINUX', 'LINUX', 'POSIX', 'GNUC']
 
@@ -280,12 +278,11 @@ class SdkHelpers(object):
             cxx.linkflags[0:0] = ['-lm']
 
         if cxx.target.platform == 'linux':
-            if sdk[cxx.target.platform]['uses_system_cxxlib']:
-                try:
-                    cxx.linkflags.remove('-static-libstdc++')
-                except ValueError:
-                    pass
-                cxx.linkflags += ['-lstdc++']
+            if not '-static-libstdc++' in cxx.linkflags \
+            and not '-static-lc++' in cxx.linkflags \
+            and not '-static-libc++' in cxx.linkflags \
+            and not '-nostdlib++' in cxx.linkflags:
+                raise Exception('Linkage against the system\'s C++ library is not allowed. Link it statically, or vendor your own.')
 
         for libname in SdkTarget.getHL2SDKLibs().keys():
             if libname in sdk and cxx.target.arch in sdk[libname]:

@@ -36,7 +36,11 @@
             "NO_HOOK_MALLOC",
             "NO_MALLOC_OVERRIDE"
         ],
-		"cflags": [
+        "cxxflags": [
+            "-Wno-overloaded-virtual",
+            "-Wno-unused-variable",
+            "-Wno-inconsistent-missing-override",
+            "-Wno-tautological-overlap-compare",
             "-Wno-deprecated-volatile"
         ],
         "x86": {
@@ -48,25 +52,7 @@
                 "lib/public/linux32/libtier0_srv.so",
                 "lib/public/linux32/libvstdlib_srv.so"
             ]
-        },
-        "uses_system_cxxlib": false
-    },
-    "mac": {
-        "defines": [
-            "NO_HOOK_MALLOC",
-            "NO_MALLOC_OVERRIDE"
-        ],
-        "x86": {
-            "postlink_libs": [
-                "lib/public/osx32/mathlib.a",
-                "lib/public/osx32/tier1.a"
-            ],
-            "dynamic_libs": [
-                "lib/public/osx32/libtier0.dylib",
-                "lib/public/osx32/libvstdlib.dylib"
-            ]
-        },
-        "cxxlib": "c++"
+        }
     },
     "windows": {
         "x86": {

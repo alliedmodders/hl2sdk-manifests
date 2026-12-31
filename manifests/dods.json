@@ -36,23 +36,21 @@
             "NO_MALLOC_OVERRIDE",
             "DOD_DLL"
         ],
-        "cflags": [
+        "cxxflags": [
             "-Wno-overloaded-virtual",
-            "-Wno-unused-function",
             "-Wno-unknown-pragmas",
             "-Wno-dangling-else",
             "-Wno-unused-variable",
-            "-Wno-unused-private-field",
+            "-Wno-unused-function",
+            "-Wno-undefined-bool-conversion",
             "-Wno-inconsistent-missing-override",
             "-Wno-tautological-overlap-compare",
             "-Wno-tautological-constant-out-of-range-compare",
-            "-Wno-undefined-bool-conversion",
             "-Wno-reorder-ctor",
             "-Wno-nontrivial-memcall",
             "-Wno-sync-alignment",
             "-Wno-deprecated-volatile",
-            "-Wno-deprecated-anon-enum-enum-conversion",
-            "-fPIC"
+            "-Wno-deprecated-anon-enum-enum-conversion"
         ],
         "x86": {
             "cflags": ["-march=pentium4", "-march=core2", "-msse2", "-mfpmath=sse"],
@@ -67,8 +65,7 @@
                 "lib/public/linux64/libtier0_srv.so",
                 "lib/public/linux64/libvstdlib_srv.so"
             ]
-        },
-        "uses_system_cxxlib": false
+        }
     },
     "windows": {
         "defines": [

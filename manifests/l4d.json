@@ -32,6 +32,11 @@
         "common"
     ],
     "linux": {
+        "cxxflags": [
+            "-Wno-overloaded-virtual",
+            "-Wno-implicit-const-int-float-conversion",
+            "-Wno-tautological-overlap-compare"
+        ],
         "defines": [
             "NO_HOOK_MALLOC",
             "NO_MALLOC_OVERRIDE"
@@ -45,25 +50,7 @@
                 "lib/linux/libtier0.so",
                 "lib/linux/libvstdlib.so"
             ]
-        },
-        "uses_system_cxxlib": false
-    },
-    "mac": {
-        "defines": [
-            "NO_HOOK_MALLOC",
-            "NO_MALLOC_OVERRIDE"
-        ],
-        "x86": {
-            "postlink_libs": [
-                "lib/mac/mathlib_i486.a",
-                "lib/mac/tier1_i486.a"
-            ],
-            "dynamic_libs": [
-                "lib/mac/libtier0.dylib",
-                "lib/mac/libvstdlib.dylib"
-            ]
-        },
-        "cxxlib": "c++"
+        }
     },
     "windows": {
         "x86": {

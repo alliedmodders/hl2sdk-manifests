@@ -29,16 +29,12 @@
         "game/shared",
         "common"
     ],
-    "metamod": {
-        "linux": {
-            "linkflags": [
-                "-lstdc++"
-            ]
-        }
-    },
     "linux": {
-		"cflags": [
-            "-Wno-deprecated-volatile"
+		"cxxflags": [
+            "-Wno-deprecated-volatile",
+            "-Wno-implicit-const-int-float-conversion",
+            "-Wno-overloaded-virtual",
+            "-Wno-tautological-overlap-compare"
         ],
         "x86_64": {
             "postlink_libs": [
@@ -53,8 +49,7 @@
         },
         "defines": [
             "_GLIBCXX_USE_CXX11_ABI=0"
-        ],
-        "uses_system_cxxlib": true
+        ]
     },
     "windows": {
         "x86": {

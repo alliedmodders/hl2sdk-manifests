@@ -27,6 +27,12 @@
     ],
     "linux": {
         "x86": {
+            "cxxflags": [
+                "-Wno-implicit-const-int-float-conversion",
+                "-Wno-overloaded-virtual",
+                "-Wno-unused-variable",
+                "-Wno-tautological-overlap-compare"
+            ],
             "postlink_libs": [
                 "lib/linux/mathlib_i486.a",
                 "lib/linux/tier1_i486.a"
@@ -35,8 +41,7 @@
                 "lib/linux/tier0_i486.so",
                 "lib/linux/vstdlib_i486.so"
             ]
-        },
-        "uses_system_cxxlib": false
+        }
     },
     "windows": {
         "x86": {

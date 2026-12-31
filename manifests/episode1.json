@@ -28,8 +28,12 @@
         "game_shared"
     ],
     "linux": {
-		"cflags": [
-            "-Wno-deprecated-volatile"
+		"cxxflags": [
+            "-Wno-deprecated-volatile",
+            "-Wno-implicit-const-int-float-conversion",
+            "-Wno-overloaded-virtual",
+            "-Wno-unused-variable",
+            "-Wno-c++11-narrowing"
         ],
         "x86": {
             "postlink_libs": [
@@ -40,8 +44,7 @@
                 "linux_sdk/tier0_i486.so",
                 "linux_sdk/vstdlib_i486.so"
             ]
-        },
-        "uses_system_cxxlib": false
+        }
     },
     "windows": {
         "x86": {

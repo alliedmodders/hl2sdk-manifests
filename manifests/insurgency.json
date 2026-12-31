@@ -30,9 +30,11 @@
         "common"
     ],
     "linux": {
-        "cflags": [
+        "cxxflags": [
+            "-Wno-implicit-const-int-float-conversion",
+            "-Wno-overloaded-virtual",
             "-Wno-deprecated-volatile",
-            "-Wno-nontrivial-memcall"
+            "-Wno-tautological-overlap-compare"
         ],
         "x86": {
             "postlink_libs": [
@@ -44,8 +46,7 @@
                 "lib/linux/libtier0_srv.so",
                 "lib/linux/libvstdlib_srv.so"
             ]
-        },
-        "uses_system_cxxlib": false
+        }
     },
     "windows": {
         "x86": {

@@ -35,13 +35,15 @@
             "NO_HOOK_MALLOC",
             "NO_MALLOC_OVERRIDE"
         ],
-        "cflags": [
+        "cxxflags": [
+            "-Wno-unknown-pragmas",
+            "-Wno-unused-variable",
+            "-Wno-tautological-overlap-compare",
             "-Wno-tautological-constant-out-of-range-compare",
-            "-Wno-undefined-bool-conversion",
-            "-Wno-nontrivial-memcall",
-            "-fPIC"
+            "-Wno-overloaded-virtual",
+            "-Wno-unused-function",
+            "-Wno-undefined-bool-conversion"
         ],
-        "cxxflags": ["-std=c++17"],
         "x86": {
             "cflags": ["-march=pentium4", "-march=core2", "-msse2", "-mfpmath=sse"],
             "dynamic_libs": [
@@ -55,18 +57,9 @@
                 "lib/public/linux64/libtier0.so",
                 "lib/public/linux64/libvstdlib.so"
             ]
-        },
-        "uses_system_cxxlib": false
-    },
-    "metamod": {
-        "linux": {
-            "linkflags": [
-                "-lstdc++"
-            ]
         }
     },
     "windows": {
-        "cxxflags": ["/std:c++17"],
         "x86": {
             "libs": [
                 "lib/public/x86/tier0.lib",

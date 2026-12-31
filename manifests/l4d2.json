@@ -33,10 +33,12 @@
             "NO_HOOK_MALLOC",
             "NO_MALLOC_OVERRIDE"
         ],
-		"cflags": [
-            "-Wno-undefined-bool-conversion",
+		"cxxflags": [
+            "-Wno-overloaded-virtual",
+            "-Wno-tautological-overlap-compare",
+            "-Wno-unused-const-variable",
             "-Wno-nontrivial-memcall",
-            "-fPIC"
+            "-Wno-undefined-bool-conversion"
         ],
         "x86": {
             "cflags": [
@@ -53,8 +55,7 @@
                 "lib/linux/libtier0_srv.so",
                 "lib/linux/libvstdlib_srv.so"
             ]
-        },
-        "uses_system_cxxlib": false
+        }
     },
     "windows": {
         "x86": {
