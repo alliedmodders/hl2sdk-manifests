@@ -45,7 +45,10 @@
                 "lib/linux64/libtier0.so",
                 "lib/linux64/libvstdlib.so"
             ]
-        }
+        },
+        "defines": [
+            "GOOGLE_PROTOBUF_NO_RTTI"
+        ]
     },
     "windows": {
         "x86_64": {

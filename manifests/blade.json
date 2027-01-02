@@ -48,7 +48,7 @@
             ]
         },
         "defines": [
-            "_GLIBCXX_USE_CXX11_ABI=0"
+            "GOOGLE_PROTOBUF_NO_RTTI"
         ]
     },
     "windows": {
@@ -69,9 +69,6 @@
                 "lib/public/win64/vstdlib.lib",
                 "lib/public/win64/interfaces.lib"
             ]
-        },
-        "defines": [
-            "_GLIBCXX_USE_CXX11_ABI=0"
-        ]
+        }
     }
 }

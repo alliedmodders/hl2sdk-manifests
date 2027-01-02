@@ -38,9 +38,6 @@
                 "lib/linux64/libsteam_api.so"
             ]
         },
-        "defines": [
-            "_GLIBCXX_USE_CXX11_ABI=0"
-        ],
         "protoc_path": "devtools/bin/linux/protoc"
     },
     "windows": {
