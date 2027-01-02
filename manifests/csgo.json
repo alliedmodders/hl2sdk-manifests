@@ -34,6 +34,10 @@
         "common"
     ],
     "linux": {
+        "defines": [
+            "_GLIBCXX_USE_CXX11_ABI=0",
+            "GOOGLE_PROTOBUF_NO_RTTI"
+        ],
 		"cxxflags": [
             "-Wno-overloaded-virtual",
             "-Wno-implicit-const-int-float-conversion",
@@ -62,12 +66,13 @@
                 "lib/linux64/libtier0_client.so",
                 "lib/linux64/libvstdlib_client.so"
             ]
-        },
-        "defines": [
-            "GOOGLE_PROTOBUF_NO_RTTI"
-        ]
+        }
     },
     "windows": {
+        "defines": [
+            "_GLIBCXX_USE_CXX11_ABI=0",
+            "GOOGLE_PROTOBUF_NO_RTTI"
+        ],
         "x86": {
             "libs": [
                 "lib/public/mathlib.lib",
